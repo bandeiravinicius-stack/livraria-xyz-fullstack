@@ -2,3 +2,5 @@
 2sis_frontend-main/
 *.zip
 .DS_Store
+
+*.db
